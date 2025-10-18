@@ -1,0 +1,396 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "אורי כהן",
+      "email": "uri@example.com",
+      "password": "1234Aa!",
+      "isAdmin": false
+    },
+    {
+      "id": "2",
+      "name": "נעמה לוי",
+      "email": "naama@example.com",
+      "password": "Naama22!",
+      "isAdmin": false
+    },
+    {
+      "id": "3",
+      "name": "דני ברק",
+      "email": "dani@example.com",
+      "password": "Dani33!",
+      "isAdmin": false
+    },
+    {
+      "id": "4",
+      "name": "יוסי נבון",
+      "email": "yossi@example.com",
+      "password": "Yossi44!",
+      "isAdmin": true
+    },
+    {
+      "id": "5",
+      "name": "דפנה מזרחי",
+      "email": "dafna@example.com",
+      "password": "Dafna55!",
+      "isAdmin": false
+    },
+    {
+      "id": "6",
+      "name": "תמר רוזן",
+      "email": "tamar@example.com",
+      "password": "Tamar66!",
+      "isAdmin": false
+    },
+    {
+      "id": "7",
+      "name": "גדי פרץ",
+      "email": "gadi@example.com",
+      "password": "Gadi77!",
+      "isAdmin": false
+    },
+    {
+      "id": "8",
+      "name": "שירה שמואלי",
+      "email": "shira@example.com",
+      "password": "Shira88!",
+      "isAdmin": false
+    },
+    {
+      "id": "9",
+      "name": "יובל אברהם",
+      "email": "yuval@example.com",
+      "password": "Yuval99!",
+      "isAdmin": false
+    },
+    {
+      "id": "10",
+      "name": "רחל בן-דוד",
+      "email": "rachel@example.com",
+      "password": "Rachel10!",
+      "isAdmin": false
+    },
+    {
+      "id": "11",
+      "name": "אילה כהנא",
+      "email": "ayala@example.com",
+      "password": "Aa1234#",
+      "isAdmin": false
+    },
+    {
+      "id": "12",
+      "name": "שירה לוי",
+      "email": "sl@example.com",
+      "password": "Sl1234!",
+      "isAdmin": false
+    },
+    {
+      "id": "13",
+      "name": "מיכל שטרן",
+      "email": "michal@example.com",
+      "password": "Ms9949!",
+      "isAdmin": false
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "הארי פוטר ואבן החכמים",
+      "price": 89.9,
+      "image": "https://upload.wikimedia.org/wikipedia/he/3/3c/%D7%94%D7%90%D7%A8%D7%99_%D7%A4%D7%95%D7%98%D7%A8_%D7%95%D7%90%D7%91%D7%9F_%D7%94%D7%97%D7%9B%D7%9E%D7%99%D7%9D_%D7%A1%D7%A4%D7%A8.jpeg",
+      "description": "הרפתקה קסומה בעולם הקסמים של הארי פוטר.",
+      "category": "ספרות פנטזיה",
+      "stock": 15
+    },
+    {
+      "id": "2",
+      "title": "הנסיך הקטן",
+      "price": 49.9,
+      "image": "https://upload.wikimedia.org/wikipedia/he/e/e0/Petit_prince_renard.jpg",
+      "description": "סיפור מופלא על חייו של הנסיך הקטן וכוכבו.",
+      "category": "ספרות ילדים",
+      "stock": 30
+    },
+    {
+      "id": "3",
+      "title": "שוליית הקוסם",
+      "price": 59,
+      "image": "https://master.library.org.il/ext_image.php?q=http://www.icl-catalog.org.il/multimedia/2007/%D7%A9%D7%95%D7%9C%D7%99%D7%99%D7%AA%20%D7%94%D7%A7%D7%95%D7%A1%D7%9D-1.jpg",
+      "description": "סיפור על מסע קסום ובלתי צפוי.",
+      "category": "ספרות פנטזיה",
+      "stock": 20
+    },
+    {
+      "id": "4",
+      "title": "איילת מטיילת",
+      "price": 45,
+      "image": "https://d3m9l0v76dty0.cloudfront.net/system/photos/4439476/original/8cd8a5b863c240fbafb7274550cae46c.jpg",
+      "description": "ספר ילדים מענין",
+      "category": "ספרי ילדים",
+      "stock": 15
+    },
+    {
+      "id": "5",
+      "title": "הדרך אל האושר",
+      "price": 39.9,
+      "image": "https://files.ondemandhosting.info/imagecache/scalefit-240x364@as=1@fm=jpeg@bg=ffffff//data/shared/themes/gold_master/product_images/he/the-way-to-happiness-paperback_he_IL.jpg",
+      "description": "מדריך מעשי להשגת אושר ושקט פנימי.",
+      "category": "התפתחות אישית",
+      "stock": 25
+    },
+    {
+      "id": "6",
+      "title": "מסע בזמן",
+      "price": 75,
+      "image": "https://img.classoos.com/books/book_322_m.jpg",
+      "description": "רומן מדע בדיוני על מסעות בזמן והשפעותיהם.",
+      "category": "מדע בדיוני",
+      "stock": 12
+    },
+    {
+      "id": "7",
+      "title": "קיצור תולדות הזמן",
+      "price": 110.5,
+      "image": "https://upload.wikimedia.org/wikipedia/he/3/35/%D7%A7%D7%99%D7%A6%D7%95%D7%A8_%D7%AA%D7%95%D7%9C%D7%93%D7%95%D7%AA_%D7%94%D7%96%D7%9E%D7%9F.jpg",
+      "description": "הסבר מרתק על היקום והזמן מדעית ופילוסופית.",
+      "category": "מדע",
+      "stock": 8
+    },
+    {
+      "id": "8",
+      "title": "סליחה",
+      "price": 29.9,
+      "image": "https://www.dani-sfarim.co.il/images/itempics/5322_300920201016341_large.jpg",
+      "description": "ספר מלמד ומחכים לגיל הרך",
+      "category": "ספרי ילדים",
+      "stock": 30
+    },
+    {
+      "id": "9",
+      "title": "תשעה קבין",
+      "price": 60,
+      "image": "https://www.intellectbooks.co.il/wp-content/uploads/20231116_161656.jpg",
+      "description": "ספר מרתק על היסטוריה ותרבות יהודית.",
+      "category": "היסטוריה",
+      "stock": 14
+    },
+    {
+      "id": "10",
+      "title": "בין הצללים",
+      "price": 72.4,
+      "image": "https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1437388819i/25944159.jpg",
+      "description": "רומן מותח המתרחש בין הצללים של העיר.",
+      "category": "מתח",
+      "stock": 9
+    },
+    {
+      "id": "11",
+      "title": "הבית של יעל",
+      "price": 39.99,
+      "image": "https://d3m9l0v76dty0.cloudfront.net/system/photos/2405895/large/04d7aa0de5c8b62a25f479d9fda08793.jpg",
+      "description": "",
+      "category": "",
+      "stock": 0
+    },
+    {
+      "id": "12",
+      "title": "סוביבור",
+      "price": 89,
+      "image": "https://img.breslev.co.il/f_auto,q_100/v1611744987/product/large/37420"
+    },
+    {
+      "id": "13",
+      "title": "חבורת תריג",
+      "price": 39.9,
+      "image": "https://bhi.co.il/wp-content/uploads/2022/06/%D7%94%D7%93%D7%9E%D7%99%D7%AA-%D7%A1%D7%A4%D7%A8-9_%D7%97%D7%93%D7%A9-2022-768x768.png",
+      "description": "ספר קומיקס מרתק ומשעשע",
+      "category": "ספרי קומיקס",
+      "stock": 58
+    },
+    {
+      "id": "14",
+      "title": "אל חזור",
+      "price": 120,
+      "image": "https://www.sifreiorhachaim.co.il/wp-content/uploads/2025/06/2570737-300x300.jpg",
+      "description": "ספר מותח ומרתק",
+      "category": "ספרי מתח",
+      "stock": 35
+    },
+    {
+      "id": "15",
+      "title": "האריה שאהב תות",
+      "price": 67,
+      "image": "https://d3m9l0v76dty0.cloudfront.net/system/photos/4439479/original/b300d1d3ae0db73a1b80b35c369dd4ab.jpg",
+      "description": "ספר ילדים מענין",
+      "category": "ספרי ילדים",
+      "stock": 24
+    },
+    {
+      "id": "16",
+      "title": "שלושת הפרפרים",
+      "price": 29.9,
+      "image": "https://agalease-baby.co.il/wp-content/uploads/2024/12/90262-600x600.jpg",
+      "description": "ספר לגיל הרך",
+      "category": "ספרי ילדים",
+      "stock": 12
+    },
+    {
+      "id": "17",
+      "title": "הספר הראשון שלי",
+      "price": 45,
+      "image": "https://www.hbooks.co.il/images/itempics/1718_040820201929161.jpg?20250424105013",
+      "description": "ספר לגיל הרך מלמד ומחכים",
+      "category": "ספרי ילדים",
+      "stock": 65
+    },
+    {
+      "id": "18",
+      "title": "מעשים קטנים",
+      "price": 30,
+      "image": "https://yefe.co.il/wp-content/uploads/2020/02/%D7%9E%D7%A2%D7%A9%D7%99%D7%9D-%D7%A0%D7%99%D7%9C%D7%95%D7%9F-%D7%9E%D7%91%D7%A6%D7%A2.gif",
+      "description": "ספר ילדים בעל מסר",
+      "category": "ספרי ילדים",
+      "stock": 34
+    },
+    {
+      "id": "19",
+      "title": "סוף העולם דרומה",
+      "price": 83,
+      "image": "https://cdn.speedsize.com/37635a9b-c908-4d07-afd6-95bb126edbc4/https://d3m9l0v76dty0.cloudfront.net/system/photos/11661020/original/718a65f7940db23694866c0364c08723.jpg",
+      "description": "ספר לחובבי מתח ",
+      "category": "ספרי מתח",
+      "stock": 23
+    },
+    {
+      "id": "20",
+      "title": "דופליקטים",
+      "price": 95,
+      "image": "https://yona-sapir.co.il/wp-content/uploads/2024/10/%D7%93%D7%95%D7%A4%D7%9C%D7%99%D7%A7%D7%98%D7%99%D7%9D-%D7%90%D7%95%D7%A6%D7%A8%D7%99%D7%9D-%D7%9B%D7%91%D7%9C%D7%99-%D7%94%D7%97%D7%99%D7%A8%D7%95%D7%AA.webp",
+      "description": "ספר עלילתי ומותח",
+      "category": "ספרי מתח",
+      "stock": 35
+    },
+    {
+      "id": "21",
+      "title": "שמח במטבח",
+      "price": 112,
+      "image": "https://www.sifreiorhachaim.co.il/wp-content/uploads/2025/06/2570785-scaled.jpg",
+      "description": "ספר בישול מוצלח",
+      "category": "ספרי בישול ואפיה",
+      "stock": 5
+    },
+    {
+      "id": "22",
+      "title": "אנשים כן משתנים",
+      "price": 98,
+      "image": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16706703/original/6cdf6ddf93c3e0226fb51686dd982203.jpg",
+      "description": "ספר מענין",
+      "category": "ספרי מבוגרים",
+      "stock": 66
+    },
+    {
+      "id": "23",
+      "title": "כי ממנו",
+      "price": 95,
+      "image": "https://d3m9l0v76dty0.cloudfront.net/system/photos/16671268/original/9356336a6896e9c187cc213e7aa2af6c.jpg",
+      "description": "ספר מרגש במיוחד",
+      "category": "ספרי מבוגרים",
+      "stock": 50
+    },
+    {
+      "id": "24",
+      "title": "הכי טוב",
+      "price": 120,
+      "image": "https://img.breslev.co.il/f_auto,q_100/v1611744987/product/large/37420",
+      "description": "גג",
+      "category": "ספרי קומיקס",
+      "stock": 10
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "userId": 1,
+      "productId": 1,
+      "comment": "פשוט קסום!"
+    },
+    {
+      "id": "2",
+      "userId": 2,
+      "productId": 1,
+      "comment": "ספר נהדר לילדים."
+    },
+    {
+      "id": "3",
+      "userId": 3,
+      "productId": 2,
+      "comment": "מרגש מאוד."
+    },
+    {
+      "id": "4",
+      "userId": 4,
+      "productId": 3,
+      "comment": "קצת איטי אבל מעניין."
+    },
+    {
+      "id": "5",
+      "userId": 5,
+      "productId": 4,
+      "comment": "חובה לכל אחד!"
+    },
+    {
+      "id": "6",
+      "userId": 6,
+      "productId": 5,
+      "comment": "לא התחברתי."
+    },
+    {
+      "id": "7",
+      "userId": 7,
+      "productId": 6,
+      "comment": "מסע מותח בזמן."
+    },
+    {
+      "id": "8",
+      "userId": 8,
+      "productId": 7,
+      "comment": "הסברים ברמה גבוהה!"
+    },
+    {
+      "id": "9",
+      "userId": 9,
+      "productId": 8,
+      "comment": "הומור חכם ומשוגע."
+    },
+    {
+      "id": "10",
+      "userId": 10,
+      "productId": 9,
+      "comment": "קצת כבד לקריאה."
+    },
+    {
+      "id": "11",
+      "userId": 1,
+      "productId": 10,
+      "comment": "מפתיע ומרגש!"
+    },
+    {
+      "id": "12",
+      "userId": 2,
+      "productId": 4,
+      "comment": "הספר האהוב עליי."
+    },
+    {
+      "id": "13",
+      "userId": "11",
+      "productId": 7,
+      "comment": "ספר נחמד"
+    },
+    {
+      "id": "14",
+      "userId": "11",
+      "productId": 2,
+      "comment": "הכי נסיך שיש"
+    }
+  ]
+}

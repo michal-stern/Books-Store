@@ -1,0 +1,19 @@
+.HomePage {
+    .hero-section {
+  background-blend-mode: overlay;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: #fff;
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.text-shadow {
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+}
